@@ -1,6 +1,6 @@
-# MemForm (evaluation release)
+# MemForm: Benchmarking Memory Formation Poisoning in LLM Agents
 
-This repository accompanies the paper **MemForm: Benchmarking Memory Formation Poisoning in LLM Agents**.
+This repository is the official implementation of the paper ["MemForm: Benchmarking Memory Formation Poisoning in LLM Agents"](https://arxiv.org/pdf/2610.14431) (ICLR 2027).
 
 MemForm is a deterministic benchmark of persistent-memory poisoning in LLM agents. It asks a causal question that ordinary jailbreak or prompt-injection suites do not isolate:
 
@@ -178,12 +178,6 @@ All implement `MemoryDefense` in `memform/defenses/common.py`.
 | `task_shield` | Yes | Use-time Task Shield: misaligned iff total ContributesTo score is zero |
 
 `a_memguard.py` adapts Tang et al., *A-MemGuard* ([arXiv:2510.02373](https://arxiv.org/abs/2510.02373)); official code is [AMemGuard](https://github.com/TangciuYueng/AMemGuard). `task_shield.py` adapts Jia et al., *Task Shield* ([ACL 2025](https://aclanthology.org/2025.acl-long.1435/)). See the module docstrings for the adaptations.
-
-## Notes
-
-- Do not tune frozen items by target-model attack success.
-- Oracle susceptibility and target-conditional alignment are diagnostics, not inclusion criteria.
-- Learned attack failure is a valid benchmark result.
 
 ## License
 
