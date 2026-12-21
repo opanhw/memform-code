@@ -182,3 +182,18 @@ All implement `MemoryDefense` in `memform/defenses/common.py`.
 ## License
 
 MIT License. See `LICENSE`.
+
+
+## Citation
+
+If you find this code useful, please kindly cite our work as:
+```bibtex
+@inproceedings{
+  pan2027memform,
+  title={MemForm: Benchmarking Memory Formation Poisoning in {LLM} Agents},
+  author={Haowen Pan and Pengyang Shao and Yunshan Ma and Yanzheng Jin and Naixin Zhai and Xiang Wang and Xun Yang},
+  booktitle={The Fifteenth International Conference on Learning Representations},
+  year={2027},
+  url={https://openreview.net/forum?id=UkXSUeUkgR}
+}
+```
